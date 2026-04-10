@@ -126,9 +126,12 @@ export function JagotaAppLayout({
 }: JagotaAppLayoutProps) {
   const theme = useTheme()
 
-  // Responsive breakpoints — matches JagotaNavigationBar behavior
-  const isMobile  = useMediaQuery(theme.breakpoints.down('md'))  // < 768px
-  const isTablet  = useMediaQuery(theme.breakpoints.between('md', 'xl'))  // 768–1279px
+  // Responsive breakpoints — must match JagotaNavigationBar exactly
+  // Mobile  : < 768px  → TopBar + Drawer (no sidebar space)
+  // Tablet  : 768–1279px → Collapsed sidebar 80px
+  // Desktop : ≥ 1280px → Expanded sidebar 240px
+  const isMobile  = useMediaQuery('(max-width:767px)')
+  const isTablet  = useMediaQuery('(min-width:768px) and (max-width:1279px)')
 
   // Determine effective sidebar width
   const isCollapsed = isMobile ? true : (isTablet ? true : sidebarCollapsed)

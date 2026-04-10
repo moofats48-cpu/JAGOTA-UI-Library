@@ -34,3 +34,31 @@ export type { JagotaTopAppBarProps, TopAppBarType, TopAppBarScrollBehavior } fro
 // ── Navigation Bar ────────────────────────────────────────────────────────────
 export { JagotaNavigationBar, JagotaAppLayout } from './NavigationBar'
 export type { JagotaNavigationBarProps, JagotaAppLayoutProps, NavItem, NavUser } from './NavigationBar'
+
+// ── Split Button ──────────────────────────────────────────────────────────────
+export { JagotaSplitButton } from './SplitButton'
+export type { JagotaSplitButtonProps, SplitButtonOption, JagotaSplitButtonVariant } from './SplitButton'
+
+// ── Carousel ──────────────────────────────────────────────────────────────────
+export { JagotaCarousel } from './Carousel'
+export type { JagotaCarouselProps } from './Carousel'
+
+// ── Checkbox ──────────────────────────────────────────────────────────────────
+export { JagotaCheckbox } from './Checkbox'
+export type { JagotaCheckboxProps } from './Checkbox'
+
+// ── Date / Time Pickers ───────────────────────────────────────────────────────
+export { JagotaDatePicker, JagotaTimePicker, JagotaDateTimePicker } from './DatePicker'
+export type { JagotaDatePickerProps, JagotaTimePickerProps, JagotaDateTimePickerProps } from './DatePicker'
+
+// ── Loading Indicator ─────────────────────────────────────────────────────────
+export { JagotaLoadingIndicator } from './LoadingIndicator'
+export type { JagotaLoadingIndicatorProps } from './LoadingIndicator'
+
+// ── Tabs ──────────────────────────────────────────────────────────────────────
+export { JagotaTabs, JagotaTab, TabPanel } from './Tabs'
+export type { JagotaTabsProps, JagotaTabProps, JagotaTabsVariant, TabPanelProps } from './Tabs'
+
+// ── Tooltip ───────────────────────────────────────────────────────────────────
+export { JagotaTooltip } from './Tooltip'
+export type { JagotaTooltipProps } from './Tooltip'

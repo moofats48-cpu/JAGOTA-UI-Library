@@ -104,6 +104,7 @@ export type { ElevationKey }   from './foundation/tokens/elevation'
 // Jagota-branded components พร้อม M3 behavior และ Jagota theme ในตัว
 // แนะนำให้ใช้ components เหล่านี้แทน MUI components โดยตรง
 export {
+  // Core
   JagotaButton,
   JagotaCard,
   JagotaTextField,
@@ -114,9 +115,22 @@ export {
   JagotaNavigationBar,
   JagotaAppLayout,
   useJagotaSnackbar,
+  // Extended
+  JagotaSplitButton,
+  JagotaCarousel,
+  JagotaCheckbox,
+  JagotaDatePicker,
+  JagotaTimePicker,
+  JagotaDateTimePicker,
+  JagotaLoadingIndicator,
+  JagotaTabs,
+  JagotaTab,
+  TabPanel,
+  JagotaTooltip,
 } from './components'
 
 export type {
+  // Core types
   JagotaButtonProps,
   JagotaButtonVariant,
   JagotaCardProps,
@@ -136,4 +150,19 @@ export type {
   JagotaAppLayoutProps,
   NavItem,
   NavUser,
+  // Extended types
+  JagotaSplitButtonProps,
+  SplitButtonOption,
+  JagotaSplitButtonVariant,
+  JagotaCarouselProps,
+  JagotaCheckboxProps,
+  JagotaDatePickerProps,
+  JagotaTimePickerProps,
+  JagotaDateTimePickerProps,
+  JagotaLoadingIndicatorProps,
+  JagotaTabsProps,
+  JagotaTabProps,
+  JagotaTabsVariant,
+  TabPanelProps,
+  JagotaTooltipProps,
 } from './components'

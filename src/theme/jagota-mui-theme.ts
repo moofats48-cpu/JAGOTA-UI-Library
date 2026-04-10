@@ -545,6 +545,67 @@ const getComponentOverrides = (scheme: ColorScheme): ThemeOptions['components'] 
     },
   },
 
+  // ── Checkbox ──────────────────────────────────────────────────────────────
+  MuiCheckbox: {
+    defaultProps: {
+      disableRipple: false,
+    },
+    styleOverrides: {
+      root: {
+        padding: '9px',
+        borderRadius: '6px',
+        color: scheme.outline,
+        '&:hover': {
+          backgroundColor: `${scheme.primary}14`,
+        },
+        '&.Mui-checked, &.MuiCheckbox-indeterminate': {
+          color: scheme.primary,
+        },
+        '&.Mui-disabled': {
+          opacity: 0.38,
+        },
+      },
+    },
+  },
+
+  // ── FormControlLabel ─────────────────────────────────────────────────────
+  MuiFormControlLabel: {
+    styleOverrides: {
+      label: {
+        fontFamily: fontFamily.plain,
+        fontSize: `${typeScale.bodyLarge.fontSize}px`,
+        color: scheme.onSurface,
+        '&.Mui-disabled': {
+          color: `${scheme.onSurface}61`,
+        },
+      },
+    },
+  },
+
+  // ── LinearProgress ────────────────────────────────────────────────────────
+  MuiLinearProgress: {
+    styleOverrides: {
+      root: {
+        height: 4,
+        borderRadius: 2,
+        backgroundColor: `${scheme.primary}1F`,
+      },
+      bar: {
+        borderRadius: 2,
+        backgroundColor: scheme.primary,
+      },
+    },
+  },
+
+  // ── CircularProgress ─────────────────────────────────────────────────────
+  MuiCircularProgress: {
+    styleOverrides: {
+      root: {
+        color: scheme.primary,
+      },
+    },
+  },
+
   // ── Paper ─────────────────────────────────────────────────────────────────
   MuiPaper: {
     styleOverrides: {
